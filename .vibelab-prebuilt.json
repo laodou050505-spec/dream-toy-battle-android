@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "processor_revision": "il2cpp-prebuild-v6",
-  "il2cpp_so_sha256": "63877ee46e1d29fd6726b27b9357e0b721dabf7ab055f3556943509698c74d54",
-  "global_metadata_sha256": "1f230f5b7eaa7bbd6b9dc08e6c67839d08c5397a69f5f40fd4299a4093ba5a6e",
+  "il2cpp_so_sha256": "aab0e64a56932532eac26634b846d7cd32d819c16b065f673b8f6385455c687c",
+  "global_metadata_sha256": "a802a361cf9606d3b17afbafb44d1039ca82fc30342978b450634ed8cc85951e",
   "unity_version": "6000.5.5f1",
   "unity_template_version": "25",
   "ndk_version": "27.2.12479018",
@@ -24,16 +24,12 @@
       "sha256": "347d5f94c94774e181ab1649257c36e2169c6e786342da6a3041bd3e16172449"
     },
     {
-      "name": "libPicoSpatializer.so",
-      "sha256": "456f0e9d75fe8b388c442dc3dc64b3495d824b8b34ff2b84cfd9a3fe09b801f6"
-    },
-    {
       "name": "lib_burst_generated.so",
-      "sha256": "73c2010fa0fcb5fe02affd8f6695fe09f1307ae2490735c859a695af83d9411e"
+      "sha256": "6e3ccf21260e4e51b35aefdb43be0591737feb94161d7be70d3508a3dc41dd9f"
     },
     {
       "name": "libil2cpp.so",
-      "sha256": "63877ee46e1d29fd6726b27b9357e0b721dabf7ab055f3556943509698c74d54"
+      "sha256": "aab0e64a56932532eac26634b846d7cd32d819c16b065f673b8f6385455c687c"
     },
     {
       "name": "libmain.so",
@@ -41,8 +37,8 @@
     },
     {
       "name": "libunity.so",
-      "sha256": "7ec23408a817a9299849dff3ce6d92195129be65600ed8d44d7ed019b4c6d785"
+      "sha256": "87e4195f5f24ed5cb79040cccb8cbad9f8c4a7d7977a994245faed2e73e7bfd1"
     }
   ],
-  "generated_at": "2026-11-27T16:19:42Z"
+  "generated_at": "2026-11-30T09:05:01Z"
 }
